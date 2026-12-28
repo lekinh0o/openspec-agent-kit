@@ -12,6 +12,11 @@ da CLI: **Explore → Propose → Apply → Verify → Archive**.
   `design.md`, `tasks.md`, ADR e README, checklists de segurança, testes,
   escala, UX e observabilidade, regras de validação de diff, anti-padrões,
   playbooks de emergência e roteiro de defesa da solução.
+- [`agents/`](agents/README.md) — quatro subagentes especializados
+  (Arquitetura/Back-end, Front-end/UX, Qualidade/Testes, Segurança/Revisão),
+  cada um com prompt de sistema pronto para colar no agente da plataforma,
+  papel, entrada, saída, regras, critério de pronto, anti-padrões e handoff
+  entre frentes. O humano orquestra; a spec aprovada é a fonte da verdade.
 
 ## Princípios
 
